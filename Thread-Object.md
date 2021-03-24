@@ -16,7 +16,7 @@ To understand how they work, imagine that 'thread_object_t' is actually a list o
 
 * `getResult()` lock current thread and unlock with putting result at list if thread resturn result 
 
-     (__throw thread_exception if thread died and return nullptr if thread died when thread died while thread not returned result and died__)
+     (__throw thread_exception if thread died and return nullptr if thread died while not returned result__)
 * `tryGetResult()` same as `getResult()` but not throwing if thred died
 * `getNewResult<T>()` same as `getResult()` but return result
 * `takeNewResult<T>()` same as `getNewResult<>()` but not save result at list
