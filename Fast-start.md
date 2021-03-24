@@ -1,5 +1,3 @@
-# Fast start
-``
 First need create thread, for this use function
 `tmgr::create_thread(function or lambda)`
  or
