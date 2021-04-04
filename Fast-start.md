@@ -7,7 +7,7 @@ First need create thread, for this use function
 
      __For work commands at below with thread object__
 
-     __Required using another thread any functions form namespace__ `tmgr::this_thread`__
+     __Required using another thread any functions form namespace__ `tmgr::this_thread`
 
      __Im recomend use `tmgr::this_thread::wanna_execute()` for check all changes with context__
 
